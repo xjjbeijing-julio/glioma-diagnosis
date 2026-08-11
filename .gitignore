@@ -1,0 +1,17 @@
+# API keys and secrets
+*.key
+*.pem
+.env
+.env.local
+credentials/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+*.swp
+*.swo
+.idea/
+.vscode/
